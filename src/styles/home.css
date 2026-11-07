@@ -1,6 +1,6 @@
 /* Homepage: short hero, menu entry points, picks and ordering steps,
    in the same card language as the juice range. */
-.journey--short{height:auto}
+.journey.journey--short{height:auto}
 .journey--short .journey-stage{position:relative;height:100svh;max-height:960px}
 
 .explore,.picks{background:var(--pale)}
