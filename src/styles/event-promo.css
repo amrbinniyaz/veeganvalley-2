@@ -2,7 +2,7 @@
 .event-promo{position:fixed;z-index:65;left:24px;bottom:24px;width:min(360px,calc(100% - 24px));padding:0 24px 22px;border-radius:24px;background:var(--green);color:var(--pale);overflow:hidden;box-shadow:0 28px 60px -24px rgba(15,30,15,.65);opacity:0;transform:translateY(24px);transition:opacity .4s var(--ease),transform .5s var(--ease)}
 .event-promo.is-open{opacity:1;transform:none}
 body.has-order .event-promo{bottom:96px}
-.event-promo-doodle{display:block;width:calc(100% + 48px);max-width:none;height:120px;margin:0 -24px 14px;object-fit:cover;object-position:center 30%;opacity:.75;border-bottom:1px solid rgba(238,242,230,.15)}
+.event-promo-photo{display:block;width:calc(100% + 48px);max-width:none;height:150px;margin:0 -24px 14px;object-fit:cover;object-position:center 55%;border-bottom:1px solid rgba(238,242,230,.15)}
 .event-promo-close{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:var(--pale);border:1px solid rgba(238,242,230,.35)}
 .event-promo-close:hover{background:var(--pale);color:var(--green)}
 .event-promo-eyebrow{font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--leaf)}
@@ -17,7 +17,7 @@ body.has-order .event-promo{bottom:96px}
 @media(max-width:767px){
   .event-promo{left:12px;right:12px;bottom:12px;width:auto}
   body.has-order .event-promo{bottom:84px}
-  .event-promo-doodle{height:96px}
+  .event-promo-photo{height:96px}
   .event-promo h2{font-size:30px}
 }
 @media(prefers-reduced-motion:reduce){.event-promo{transition:opacity .2s;transform:none}}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="390 332 350 290" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>A coffee branch in fruit</title>
+  <style>
+    path[fill],ellipse,circle { fill: #24462c; }
+    path[stroke],g[stroke],ellipse,circle { stroke: #d3e4aa; stroke-width: 1; }
+  </style>
+  <defs>
+    <g id="leaf">
+      <path d="M0 0C6-17 10-27 32-32c11-2 10-8 24-7 21 3 18-5 43 7 24 5 34 26 58 31-16 3-23 22-47 24-12 1-14 12-32 11-14-2-21 8-37 1C24 27 12 32 0 0Z" fill="currentColor" stroke="#183b29" stroke-width="3.6"/>
+      <path d="M3-1Q26-20 74-10t79 9c-17 5-29 21-47 21-17 3-14 13-38 11-25 6-47-1-65-32Z" fill="#152f23" opacity=".42"/>
+      <path d="M33-29q25-13 52-6l-19 6 16 4-34-3 10 4-31 2Z" fill="#e1d380" opacity=".32"/>
+      <g stroke="#b5c77a" stroke-width="1.75">
+        <path d="M0 0q34-25 89-8 36 10 68 7M22-10q-3 19 17 36M42-13Q39 11 60 28M65-12q1 22 17 37M86-8q9 21 22 24M108-4q6 8 15 10" />
+        <path d="M23-10q1-12 9-18m8 15q6-16 17-20m4 20q8-17 28-20m-3 23q10-13 19-14m2 20q7-8 14-9"/>
+      </g>
+      <path d="M2-1Q22-16 53-14" stroke="#dfd888" stroke-width="3"/>
+      <path d="M16 0q5 21 28 28m-8-40q-1 24 14 35m28-26q6 15 16 20M48 1q1 8 10 15m38-15 3 5" stroke="#1a412c" stroke-width="2"/>
+    </g>
+    <g id="cherry">
+      <ellipse rx="14" ry="17" fill="currentColor" stroke="#253722" stroke-width="3.4"/>
+      <path d="M-11 5q12 8 22-10 3 18-10 20-9 1-12-10Z" fill="#9c3e22"/>
+      <path d="M-8-4q1-5 6-6" stroke="#ffd385" stroke-width="4"/>
+      <path d="M0 12l6-2" stroke="#5e301e" stroke-width="2.3"/>
+    </g>
+    <path id="petal" d="M0 0C-26-11-9-37 0-29 13-29 8-7 0 0Z" fill="#fff4cf" stroke="#29492e" stroke-width="2.5"/>
+    <g id="bloom">
+      <use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+      <circle r="7" fill="#ecad38" stroke="#c28425" stroke-width="2"/>
+      <path d="M-5-5l-4-7m11 7 3-8m2 12 8-2M-6 2l-9 3M4 6l4 7" stroke="#ce8c31" stroke-width="3"/>
+    </g>
+  </defs>
+  <use href="#leaf" color="#436e37" transform="translate(524 520) rotate(-70) scale(.95 .98)"/>
+  <use href="#leaf" color="#739747" transform="translate(526 512) rotate(-39) scale(1.17 1.04)"/>
+  <use href="#leaf" color="#385f35" transform="translate(527 525) rotate(-16) scale(1.18 .94)"/>
+  <use href="#leaf" color="#678939" transform="translate(477 551) rotate(5) scale(1.11 1.07)"/>
+  <path d="M412 582q87-30 116-64l81-66" stroke="#213b23" stroke-width="8"/>
+  <path d="M417 580q80-25 108-61l55-44" stroke="#afaa61" stroke-width="3"/>
+  <path d="M494 540q-4-19 16-36m12 11 22-3m-89 53 16-30m23 7 19 4" stroke="#203622" stroke-width="5"/>
+  <use href="#cherry" color="#c66729" transform="translate(492 496) rotate(11) scale(.8)"/>
+  <use href="#cherry" color="#ec8541" transform="translate(518 501) rotate(17) scale(.9)"/>
+  <use href="#cherry" color="#e56b37" transform="translate(540 515) rotate(28)"/>
+  <use href="#cherry" color="#e9552c" transform="translate(502 518) rotate(-26) scale(.9)"/>
+  <use href="#cherry" color="#f68c36" transform="translate(515 544) rotate(-64)"/>
+  <use href="#cherry" color="#e9542d" transform="translate(474 531) rotate(-54)"/>
+  <use href="#bloom" transform="translate(559 461) rotate(-15) scale(.81)"/>
+  <use href="#bloom" transform="translate(582 491) rotate(27) scale(.59)"/>
+</svg>

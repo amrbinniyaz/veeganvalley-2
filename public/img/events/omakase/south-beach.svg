@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 172" fill="none">
+  <title>South Beach, Kozhikode, 10 January 2027</title>
+  <defs>
+    <mask id="perforated">
+      <rect width="112" height="140" fill="white"/>
+      <rect x="0" y="0" width="112" height="140" stroke="black" stroke-width="6" stroke-linecap="round" stroke-dasharray=".1 9.23"/>
+    </mask>
+    <path id="palm" d="M-4 69Q7 35-1-2 13 35 2 69ZM0 0Q-18-18-36 1l12-4-5 5 16-6-3 4 13-1q-26 0-24 25l9-12-1 6 9-11-2 8 10-12q-12 17 3 30l-1-8 5 5-2-11 4 3-5-17 14 12-2-7 10 8-2-6 10 3Q22 0 4 0q14-6 25-2l-7-5 6-2Q15-14 3-4l5-13-6 5-1-6-3 12q-8-17-28-12l8 2-2 1 12 4-3 1Z"/>
+    <path id="cancel" d="M1 22C19-4 42 30 69 7"/>
+  </defs>
+  <g transform="translate(149 5) rotate(11)">
+    <g mask="url(#perforated)">
+      <rect width="112" height="140" fill="#fff4d7"/>
+      <rect x="9" y="9" width="94" height="122" fill="#245147"/>
+      <rect x="13" y="13" width="86" height="91" fill="#ebc36b"/>
+      <circle cx="49" cy="56" r="24" fill="#fff3cf"/>
+      <path d="M13 75q15-2 29 3t28-1 29-5v33H13Z" fill="#f8f0ca"/>
+      <path d="M13 71q31 6 43 5l11-2 7-5 5 2 8-7 12-1v36H13Z" fill="#5c8b76"/>
+      <path d="M13 79h86v24H13Z" fill="#234f55"/>
+      <path d="M13 81h86m-78 4c19-3 32 5 49 0M14 91c14-4 22 4 46 1s29-3 39-2m-43 7q12-3 29 1" stroke="#b4c896" stroke-width="1.8"/>
+      <path d="M13 100q12-7 32-5t34-3q13-6 20-18v31H13" fill="#fff1c8"/>
+      <g fill="#153c3c">
+        <use href="#palm" transform="translate(73 35) rotate(-9) scale(.82)"/>
+        <use href="#palm" transform="translate(87 49) rotate(12) scale(.45)"/>
+        <path d="M47 105q35-14 38-21 8-10 14-11v32Z"/>
+      </g>
+      <path d="M24 39q6-1 8 4 3-5 8-5m-1-9q5 0 6 4 1-4 7-6" stroke="#163a3a" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M11 11h90v95H11z" stroke="#245147" stroke-width="4"/>
+      <text x="56" y="121.8" fill="#fff5d6" text-anchor="middle" font-family="Georgia,serif" font-size="10.8" font-weight="bold" letter-spacing=".3">SOUTH BEACH</text>
+    </g>
+  </g>
+  <g transform="translate(5 28) rotate(-9 82 65)" stroke="#e4e7c2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="1.8" opacity=".9">
+      <use href="#cancel" x="0" y="32"/><use href="#cancel" x="0" y="40"/>
+      <use href="#cancel" x="0" y="48"/><use href="#cancel" x="0" y="56"/>
+      <use href="#cancel" x="0" y="64"/>
+    </g>
+    <g transform="translate(95 63)">
+      <circle r="44" stroke-width="2.5" stroke-dasharray="53 2 15 1 120 3"/>
+      <circle r="40.5" stroke-width="1"/>
+      <path d="M-26-13a29 29 0 0 1 52 0m-52 26a29 29 0 0 0 52 0M-38-10h76m0 20h-76" stroke-width="1.2"/>
+      <path id="postal-arc" d="M-31 0a31 31 0 1 1 62 0" stroke="none"/>
+      <text font-family="Arial,sans-serif" font-weight="bold" font-size="9.3" letter-spacing="1.1" stroke="none" fill="#e4e7c2" text-anchor="middle"><textPath href="#postal-arc" startOffset="50%">KOZHIKODE</textPath></text>
+      <text font-family="Courier,monospace" font-weight="bold" font-size="10.9" stroke="none" fill="#e4e7c2" text-anchor="middle" y="4">10 JAN 2027</text>
+      <g transform="translate(0 20)" stroke-width="1.7">
+        <path d="m-11 0 2 2 3-2m12 0 2 2 3-2M-4 0h8M0-4v8"/>
+      </g>
+    </g>
+  </g>
+</svg>

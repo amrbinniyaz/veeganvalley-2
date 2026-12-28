@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 650" fill="none">
+  <title>Sunrise by the sea</title>
+  <defs>
+    <clipPath id="horizon">
+      <circle cx="357" cy="334" r="252"/>
+    </clipPath>
+    <linearGradient id="dawn" x2="0" y2="1">
+      <stop stop-color="#ffe095"/>
+      <stop offset=".84" stop-color="#fff1bb"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0.12" y2="1">
+      <stop stop-color="#a5c99e"/>
+      <stop offset="1" stop-color="#729a76"/>
+    </linearGradient>
+    <path id="frond" d="M0 0C16-24 48-36 83-16L70-18 73-15 60-18 62-15 54-16 48-19 52-15 43-16 37-19 40-15 31-14 26-18 29-13 19-10 15-13 17-9Z"/>
+    <g id="palm" fill="currentColor">
+      <path d="M-18 152Q5 75-2-3L2-3Q11 78-5 152Z"/>
+      <use href="#frond"/>
+      <use href="#frond" transform="rotate(29) scale(.95 1.08)"/>
+      <use href="#frond" transform="rotate(51) scale(.86 .91)"/>
+      <use href="#frond" transform="rotate(91) scale(.71 .86)"/>
+      <use href="#frond" transform="rotate(-41) scale(.68 .91)"/>
+      <use href="#frond" transform="rotate(11) scale(-1 .9)"/>
+      <use href="#frond" transform="rotate(-25) scale(-.85 .97)"/>
+      <use href="#frond" transform="rotate(-69) scale(-.87 1)"/>
+      <use href="#frond" transform="rotate(-103) scale(-.68 .75)"/>
+      <use href="#frond" transform="rotate(48) scale(-.72 .68)"/>
+      <circle r="9"/>
+      <circle cx="-8" cy="7" r="5"/>
+    </g>
+  </defs>
+  <g stroke="#486836" opacity=".35">
+    <circle cx="357" cy="334" r="271"/>
+    <path d="M77 332c0-132 94-252 232-274M85 388c9 57 46 117 96 160m448-143c9-35 10-82 4-119" stroke-linecap="round"/>
+    <circle cx="101" cy="244" r="2.5" fill="#486836"/>
+  </g>
+  <g clip-path="url(#horizon)">
+    <circle cx="357" cy="334" r="252" fill="url(#dawn)"/>
+    <g fill="#fff6d9">
+      <path d="M100 243q10-17 39-14 14-17 40-2 19-1 27 6 36-3 50 5Z"/>
+      <path d="M404 306q22-11 42-10 25-29 50-14 23-33 54 0 54-7 67 24Z"/>
+      <path d="M94 175q25-2 39-12 19-1 22 4 27-4 48 5Z"/>
+    </g>
+    <path fill="#d5d597" d="M75 399v-33l53-12 58 20 117 19q94-12 108-8c32-13 58-10 85-16l46-16 88-9v55Z"/>
+    <g color="#96ad71">
+      <path fill="currentColor" d="M412 395q26-17 58-20l13 2 7-4 7 1 4-9 8 1 8-8 12 2 6-14 13 3 19-13 65 7v52Z"/>
+      <use href="#palm" transform="translate(477 340) scale(.3)"/>
+      <use href="#palm" transform="translate(520 317) rotate(13) scale(.38)"/>
+      <use href="#palm" transform="translate(583 312) rotate(-22) scale(.44)"/>
+      <use href="#palm" transform="translate(531 333) rotate(-7) scale(.32)"/>
+    </g>
+    <path d="M0 390h710v240H0z" fill="url(#sea)"/>
+    <path d="M80 390H630" stroke="#456740" stroke-width="2"/>
+    <g fill="#fff2c9">
+      <path d="M326 393l205 2-150 2-25 5 79 4-183 2-142-3 145-7-32-4Z"/>
+      <path d="M168 413l120 4 214-2-149 8 40 3-196 2Z"/>
+      <path d="M28 443l197-4 142 1 4 6-250 1zm270 11h216l-140 3-18 3 58 2-184 3z"/>
+      <path d="M472 431l130-4-24 4zm-362 38l118-3-49 5zm331 12l151-6-37 6zm-75 24l127-6 60 1z"/>
+    </g>
+    <g color="#648557">
+      <path fill="currentColor" d="M631 396l-183-2 4-3 17-1 7-6 12 1 8-8 6 1 9-7 9 3 11-5 18-9 39-3 12-13 38-5Z"/>
+      <use href="#palm" transform="translate(560 278) rotate(-10) scale(.72)"/>
+      <use href="#palm" transform="translate(603 282) rotate(20) scale(.86)"/>
+      <use href="#palm" transform="translate(507 327) rotate(-24) scale(.46)"/>
+      <use href="#palm" transform="translate(538 349) rotate(-14) scale(.31)"/>
+      <path d="M650 398l-141 1 32 4-70 3 94 5-56 7 108 2zM84 403l83-3-72-4z" fill="currentColor"/>
+    </g>
+    <path d="M73 445l128 11-44 5 90 3-114 6 11 9-39 2zm341 109l168-36-135 12 52-15-107 14z" fill="#527951" opacity=".68"/>
+  </g>
+  <g stroke="#426238" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" transform="translate(5 -59)">
+    <path d="M155 185q15-1 23 12 5-17 24-23-17 9-23 27-8-12-24-16Z" fill="#426238"/>
+    <path d="M202 207q12-3 18 3 7-9 18-9-10 2-18 12-7-6-18-6Z" fill="#426238"/>
+    <path d="M113 214q9-2 17 4 2-8 13-12"/>
+  </g>
+</svg>
