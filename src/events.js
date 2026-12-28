@@ -473,6 +473,16 @@ function requestURL(form) {
   return 'https://wa.me/917736005800?text=' + encodeURIComponent(lines.join('\n'))
 }
 
+// Count calendar days in Kozhikode, wherever the visitor is.
+function showCountdown() {
+  const day = ms => Math.floor((ms + 19800000) / 86400000)
+  const left = day(closes) - day(Date.now())
+  const line = $('.countdown')
+  $('strong', line).textContent = left > 1 ? left : left === 1 ? 'Tomorrow' : 'Today'
+  $('span', line).textContent = left > 1 ? 'days to go' : 'see you at the bar!'
+  line.hidden = false
+}
+
 function setupBooking() {
   const form = $('#request')
   const name = $('#guest')
@@ -482,6 +492,7 @@ function setupBooking() {
     clearTimeout(timer)
     const wasEditing = form.contains(document.activeElement)
     form.hidden = true
+    $('.countdown').hidden = true
     $('.finished').hidden = false
     $('#booking-title').innerHTML = 'THANK <em>you.</em>'
     document.querySelectorAll('[data-book-label]').forEach(label => {
@@ -495,7 +506,8 @@ function setupBooking() {
     clearTimeout(timer)
     const remaining = closes - Date.now()
     if (remaining <= 0) return finish()
-    timer = setTimeout(checkTime, Math.min(remaining, 86400000))
+    showCountdown()
+    timer = setTimeout(checkTime, Math.min(remaining, 600000))
   }
 
   if (Date.now() >= closes) return finish()

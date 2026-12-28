@@ -73,6 +73,10 @@
   margin-top: clamp(24px, 2.1vw, 34px);
 }
 .intro strong { font-weight: 650; }
+.countdown { display: flex; align-items: baseline; gap: 10px; margin-top: clamp(14px,1.4vw,24px); }
+.countdown[hidden] { display: none; }
+.countdown strong { font: 600 clamp(40px,3.6vw,60px)/1 var(--display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.countdown span { font: 600 clamp(26px,2.2vw,36px)/1 var(--hand); color: #7d3512; transform: rotate(-3deg); }
 .hero-links { display: flex; align-items: center; gap: clamp(20px, 2.4vw, 40px); margin-top: clamp(26px, 2.35vw, 38px); }
 .hero-links .text-link { font-weight: 550; gap: 16px; }
 .hero-links .text-link .icon { font-size: 19px; }
@@ -675,8 +679,11 @@
     margin-top: 16px;
     text-wrap: balance;
   }
-  .brew { margin: 12px 0 0; width: min(104%, 438px); grid-row: 5; }
-  .hero-links { grid-row: 6; gap: clamp(14px, 5vw, 30px); margin-top: 14px; }
+  .countdown { grid-row: 5; margin-top: 12px; }
+  .countdown strong { font-size: 38px; }
+  .countdown span { font-size: 25px; }
+  .brew { margin: 6px 0 0; width: min(104%, 438px); grid-row: 6; }
+  .hero-links { grid-row: 7; gap: clamp(14px, 5vw, 30px); margin-top: 14px; }
   .hero-links .pill-button { font-size: 14px; padding: 15px 18px; gap: 12px; }
   .hero-links .text-link { font-size: 14px; gap: 6px; }
   .hero-links .text-link .icon { font-size: 17px; }
