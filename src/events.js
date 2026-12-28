@@ -382,6 +382,8 @@ function setupArt() {
     link.addEventListener('click', event => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
       event.preventDefault()
+      // Tracked here because Umami's link attribute would leave the page.
+      window.umami?.track(link.closest('.poster') ? 'Event view poster' : 'Event view café art')
       photo.src = link.href
       photo.alt = link.closest('.poster') ? 'Original Omakase 2027 event poster' : $('img', link).alt
       dialog.showModal()
@@ -512,6 +514,7 @@ function setupBooking() {
 
   if (Date.now() >= closes) return finish()
   setupCounter(form)
+  name.addEventListener('input', () => window.umami?.track('Event booking started'), { once: true })
   name.addEventListener('input', () => {
     name.setCustomValidity(name.value && !name.value.trim() ? 'Please enter your name.' : '')
   })
